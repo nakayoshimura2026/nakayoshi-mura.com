@@ -1,26 +1,16 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-nakayoshi-bg: #F5F2EE;
+  --color-nakayoshi-text: #5C5149;
+  --color-nakayoshi-green: #8BA888;
+  --color-nakayoshi-brown: #C4956A;
+  --color-nakayoshi-cream: #E8E0D0;
+  --color-nakayoshi-pink: #F0B8B0;
+  --color-nakayoshi-beige: #D4C4B0;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #F5F2EE;
+  color: #5C5149;
 }
